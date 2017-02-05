@@ -8,13 +8,13 @@ The steps to do so are outlined in the [README.md](https://github.com/KnowledgeL
 ## Running
 The DPLA Service Hub requires a running instance of the [Docker](https://docker.com) image [jermnelson/semantic-server-core](https://hub.docker.com/r/jermnelson/semantic-server-core/) that bundles a Blazegraph RDF Triplesstore and Fedora Commons Digital Repository. The easiest way to run this image with Blazegraph running on port 9999 and Fedora on port 8080 is:
 
-    `docker run -p 8080:8080 -p 9999:9999 jermnelson/semantic-server-core:dev`
+    docker run -p 8080:8080 -p 9999:9999 jermnelson/semantic-server-core:dev
 
 ## Custom Jobs
-* [Colorado College](cc.md) - Islandora/MODS metadata
-* [Colorado State Publications](co-state-pubs.md) - Islandora/MODS metadata
-* [Denver Public Library](dpl-dc.md) - Content DM/Dublin Core XML RDF
-* [History Colorado](hs-csv.md) - Comma separated value (CSV) file 
-* [Marmot](marmot.md) - Islandora/MODS and Marmot-custom metadata
-* [University of Wyoming](uwy.md) - Islandora/MODS metadata
-* [Wyoming State Library](wy-st.md) - PTFS XML
+* [Colorado College](Colorado-College-DPLA) - Islandora/MODS metadata
+* [Colorado State Publications](Colorado-State-Publications-DPLA) - Islandora/MODS metadata
+* [Denver Public Library](Denver-Public-Library-DPLA) - Content DM/Dublin Core XML RDF
+* [History Colorado](History-Colorado-DPLA) - Comma separated value (CSV) file 
+* [Marmot](Marmot-DPLA) - Islandora/MODS and Marmot-custom metadata
+* [University of Wyoming](University-of-Wyoming-DPLA) - Islandora/MODS metadata
+* [Wyoming State Library](Wyoming-State-Library-DPLA) - PTFS XML
