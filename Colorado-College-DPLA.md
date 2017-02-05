@@ -1,5 +1,4 @@
-# Colorado College DP.LA Ingestion
-
+# Colorado College DPLA
 ## Ingesting
 ### Single Record
 ### Batch Records
