@@ -1,4 +1,4 @@
-# Colorado State Publications Library DP.LA
+# Colorado State Publications Library and DPLA
 
 ## Ingesting
 ### Single Record
