@@ -10,6 +10,9 @@ The DPLA Service Hub requires a running instance of the [Docker](https://docker.
 
     docker run -p 8080:8080 -p 9999:9999 jermnelson/semantic-server-core:dev
 
+## Command-line Ingester
+To ingest input metadata into BIBFRAME Linked Data, a command-line script [profile.py][PF] is called with different required arguments and optional parameters that either directly posts the resulting RDF into a triplestore or you can optionally output to a RDF Turtle file. There are two commands, *add_record* and *add_batch*, that are available in [profile.py][PF]. 
+
 ## Custom Jobs
 * [Colorado College](Colorado-College-DPLA) - Islandora/MODS metadata
 * [Colorado State Publications](Colorado-State-Publications-DPLA) - Islandora/MODS metadata
@@ -18,3 +21,5 @@ The DPLA Service Hub requires a running instance of the [Docker](https://docker.
 * [Marmot](Marmot-Library-Network-and-DPLA) - Islandora/MODS and Marmot-custom metadata
 * [University of Wyoming](University-of-Wyoming-DPLA) - Islandora/MODS metadata
 * [Wyoming State Library](Wyoming-State-Library-DPLA) - PTFS XML
+
+PF: https://github.com/KnowledgeLinks/dpla-service-hub/blob/master/profile.py
