@@ -15,6 +15,6 @@ The DPLA Service Hub requires a running instance of the [Docker](https://docker.
 * [Colorado State Publications](Colorado-State-Publications-DPLA) - Islandora/MODS metadata
 * [Denver Public Library](Denver-Public-Library-DPLA) - Content DM/Dublin Core XML RDF
 * [History Colorado](History-Colorado-DPLA) - Comma separated value (CSV) file 
-* [Marmot](Marmot-DPLA) - Islandora/MODS and Marmot-custom metadata
+* [Marmot](Marmot-Library-Network-and-DPLA) - Islandora/MODS and Marmot-custom metadata
 * [University of Wyoming](University-of-Wyoming-DPLA) - Islandora/MODS metadata
 * [Wyoming State Library](Wyoming-State-Library-DPLA) - PTFS XML
