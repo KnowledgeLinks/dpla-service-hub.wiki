@@ -24,7 +24,7 @@ The **add_record** command is for a single record ingestion. This command takes 
 
 `--at_url` A URL to the metadata you want to ingest, This is an optional parameter but if missing then, the `--in_file` MUST be present.
 
-`--out_file` Full path and file name that saves the output of the ingester to a RDF Turtle file.
+`--out_file` Full path and file name that saves the output of the ingester to a RDF Turtle file. This is an optional parameter and if missing the ingester will submit the new linked data to the triplestore defined in the configuration file.
 
 ## Custom Jobs
 * [Colorado College](Colorado-College-DPLA) - Islandora/MODS metadata
