@@ -10,7 +10,7 @@
 1.  Change directories to `/home/p2p_user`
 1.  Activate the **p2p_env** virtual python environment:
     
-    `source p2p_env/bin/activate1`
+    `source p2p_env/bin/activate`
 1.  Run the **load.py** script to load the triplestore and index the RDF into Elasticsearch:
 
     `python load.py`
