@@ -1,5 +1,5 @@
 ## Start-up Plains2Peaks DPLA Service Hub
-1.  Login to the Digital Ocean virtual machine as the `p2p_user` 
+1.  Login to the Digital Ocean virtual machine as the `p2p_user` and sudo su
 1.  Change directory to `/etc/dpla-service-hub/`
 1.  Stop any running containers `docker-compose stop` with Docker Compose
 1.  Run the `flush.sh` bash script to remove all containers and images
